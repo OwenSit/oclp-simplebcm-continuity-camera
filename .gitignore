@@ -1,0 +1,14 @@
+# Never commit private EFI files, backups, logs, upstream blobs, or dependencies.
+local-backups/
+.local/
+*.kext/
+*.efi
+*.dmg
+*.pkg
+*.zip
+*.plist
+*.log
+*.pyc
+__pycache__/
+.venv/
+.DS_Store
